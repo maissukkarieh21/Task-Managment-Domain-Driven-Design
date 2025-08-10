@@ -1,0 +1,11 @@
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\bin\Debug\net6.0\TaskManagment.Domain.deps.json
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\bin\Debug\net6.0\TaskManagment.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\bin\Debug\net6.0\TaskManagment.Domain.pdb
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\TaskManagment.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\TaskManagment.Domain.AssemblyInfoInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\TaskManagment.Domain.AssemblyInfo.cs
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\TaskManagment.Domain.csproj.CoreCompileInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\TaskManagment.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\refint\TaskManagment.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\TaskManagment.Domain.pdb
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Domain\obj\Debug\net6.0\ref\TaskManagment.Domain.dll

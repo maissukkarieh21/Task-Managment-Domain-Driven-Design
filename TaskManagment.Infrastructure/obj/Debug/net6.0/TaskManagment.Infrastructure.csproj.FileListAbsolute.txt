@@ -1,0 +1,17 @@
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Infrastructure.deps.json
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Infrastructure.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Infrastructure.pdb
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Application.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Domain.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Application.pdb
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\bin\Debug\net6.0\TaskManagment.Domain.pdb
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.AssemblyInfo.cs
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.csproj.CopyComplete
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\refint\TaskManagment.Infrastructure.dll
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\TaskManagment.Infrastructure.pdb
+C:\Users\m.sukkarieh.ext\source\repos\TaskManagment.Api\TaskManagment.Infrastructure\obj\Debug\net6.0\ref\TaskManagment.Infrastructure.dll
